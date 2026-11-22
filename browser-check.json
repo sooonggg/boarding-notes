@@ -1,0 +1,226 @@
+{
+  "checked_at": "2026-11-22T15:14:06.205Z",
+  "executor": "Codex 使用實際瀏覽器操作，非使用者自行測試",
+  "desktop": [
+    {
+      "hash": "#slide-1",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-2",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-3",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-4",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-5",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-6",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-7",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-8",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-9",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-10",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-11",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-12",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-13",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-14",
+      "overflow": false,
+      "visible": 1
+    },
+    {
+      "hash": "#slide-15",
+      "overflow": false,
+      "visible": 1
+    }
+  ],
+  "mobile_390": [
+    {
+      "hash": "#slide-1",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-2",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-3",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-4",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-5",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-6",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-7",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-8",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-9",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-10",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-11",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-12",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-13",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-14",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    },
+    {
+      "hash": "#slide-15",
+      "scrollWidth": 390,
+      "visible": 1,
+      "width": 390
+    }
+  ],
+  "other_mobile_pages": [
+    {
+      "page": "/index.html",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "page": "/sources.html",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "page": "/workflow.html",
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "page": "/submission.html",
+      "scrollWidth": 390,
+      "width": 390
+    }
+  ],
+  "quiz": [
+    {
+      "wrong": "再想一下。以容器容量判斷；一般手提液體容器不得超過 100 mL。",
+      "right": "答對了。以容器容量判斷；一般手提液體容器不得超過 100 mL。"
+    },
+    {
+      "wrong": "再想一下。行動電源不可託運，需手提攜帶並符合限制。",
+      "right": "答對了。行動電源不可託運，需手提攜帶並符合限制。"
+    },
+    {
+      "wrong": "再想一下。兩家行動電源容量條件不同，不能直接套用。",
+      "right": "答對了。兩家行動電源容量條件不同，不能直接套用。"
+    }
+  ],
+  "interaction_checks": {
+    "first_previous_disabled": true,
+    "last_next_disabled": true,
+    "dropdown_15_pages": true,
+    "previous_next_buttons": true,
+    "keyboard_right_from_6_to_7": true,
+    "deep_link_slide6": true,
+    "checklist_1_of_6": true,
+    "wiki_power_anchor": true
+  },
+  "console_warnings_errors": [],
+  "limitations": [
+    "未實際搭機或驗證任何個人入境資格",
+    "來源新舊與適用範圍由來源審閱確認，程式無法保證未來規則不變",
+    "無長期使用者測試"
+  ],
+  "passed": true
+}

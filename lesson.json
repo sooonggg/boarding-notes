@@ -1,0 +1,174 @@
+[
+  {
+    "title": "第一次自己出國，\n從打包到抵達。",
+    "kicker": "你的第一趟獨立飛行",
+    "query": "新手要理解哪些階段？",
+    "claims": [
+      "documents",
+      "bags",
+      "departure-flow",
+      "arrive"
+    ],
+    "type": "cover",
+    "extra": ""
+  },
+  {
+    "title": "機票買好了，\n文件也準備好了嗎？",
+    "kicker": "行前準備",
+    "query": "出發前該查哪些文件？",
+    "claims": [
+      "documents",
+      "organize"
+    ],
+    "type": "content",
+    "extra": ""
+  },
+  {
+    "title": "先分行李，\n再開始打包。",
+    "kicker": "打包小抄",
+    "query": "隨身與託運有何差別？",
+    "claims": [
+      "bags",
+      "eva-bag"
+    ],
+    "type": "bags",
+    "extra": ""
+  },
+  {
+    "title": "瓶子只剩一點，\n也要看容器容量。",
+    "kicker": "液體怎麼帶",
+    "query": "200 mL 瓶子剩一點可手提嗎？",
+    "claims": [
+      "liquid"
+    ],
+    "type": "liquid",
+    "extra": ""
+  },
+  {
+    "title": "行動電源，\n放對地方更重要。",
+    "kicker": "長榮航空案例",
+    "query": "長榮的行動電源放哪裡？",
+    "claims": [
+      "eva-power",
+      "capacity"
+    ],
+    "type": "power",
+    "extra": ""
+  },
+  {
+    "title": "同樣飛韓國，\n規則不一定相同。",
+    "kicker": "航空公司比較",
+    "query": "可以把華航與大韓的容量條件混用嗎？",
+    "claims": [
+      "ci-power",
+      "ke-power",
+      "compare-rule"
+    ],
+    "type": "compare",
+    "extra": ""
+  },
+  {
+    "title": "換你打包。",
+    "kicker": "30 秒練習",
+    "query": "三種打包判斷是否正確？",
+    "claims": [
+      "liquid",
+      "eva-power",
+      "compare-rule"
+    ],
+    "type": "quiz",
+    "extra": ""
+  },
+  {
+    "title": "截止時間，\n不是到機場的時間。",
+    "kicker": "報到與交運",
+    "query": "線上報到及一小時截止代表什麼？",
+    "claims": [
+      "time",
+      "bagdrop"
+    ],
+    "type": "content",
+    "extra": ""
+  },
+  {
+    "title": "登機證，\n先讀懂這幾格。",
+    "kicker": "登機證辨識",
+    "query": "Gate、Boarding time、Seat 是什麼？",
+    "claims": [
+      "pass"
+    ],
+    "type": "ticket",
+    "extra": ""
+  },
+  {
+    "title": "安檢與證照查驗，\n是兩個關卡。",
+    "kicker": "桃園出境案例",
+    "query": "完成報到後接著做什麼？",
+    "claims": [
+      "departure-flow",
+      "screening"
+    ],
+    "type": "route",
+    "extra": ""
+  },
+  {
+    "title": "先找到登機門，\n再安心等候。",
+    "kicker": "準備登機",
+    "query": "何時應前往登機門？",
+    "claims": [
+      "gate"
+    ],
+    "type": "gate",
+    "extra": ""
+  },
+  {
+    "title": "入境卡不是簽證，\n免 K-ETA 也不是全免。",
+    "kicker": "目的地練習：韓國",
+    "query": "韓國入境卡與 K-ETA 差在哪？",
+    "claims": [
+      "entry-form",
+      "exempt",
+      "korea-case"
+    ],
+    "type": "content",
+    "extra": ""
+  },
+  {
+    "title": "下飛機後，\n跟著入境指標走。",
+    "kicker": "抵達仁川案例",
+    "query": "入境後如何領行李與通過海關？",
+    "claims": [
+      "arrive",
+      "customs"
+    ],
+    "type": "arrival",
+    "extra": ""
+  },
+  {
+    "title": "卡住的時候，\n知道向誰求助。",
+    "kicker": "實用英文",
+    "query": "行李未到或找不到交通怎麼辦？",
+    "claims": [
+      "lost",
+      "transport",
+      "help-phrases"
+    ],
+    "type": "help",
+    "extra": ""
+  },
+  {
+    "title": "你不用背下全部。\n知道下一步就夠了。",
+    "kicker": "出發前最後確認",
+    "query": "如何把知識變成準備清單？",
+    "claims": [
+      "documents",
+      "liquid",
+      "eva-power",
+      "time",
+      "exempt",
+      "customs"
+    ],
+    "type": "finish",
+    "extra": ""
+  }
+]

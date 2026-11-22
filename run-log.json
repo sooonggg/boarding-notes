@@ -1,0 +1,303 @@
+{
+  "built_at": "2026-11-22T23:14:20+08:00",
+  "mode": "Codex 協助查詢、整理及寫程式；Python 依 Wiki ID 選取內容產生 HTML。不是網站訪客即時呼叫 LLM 的自動代理，也沒有使用向量資料庫。",
+  "ingested_source_count": 14,
+  "wiki_topics": 8,
+  "slide_count": 15,
+  "retrieval_trace": [
+    {
+      "slide": 1,
+      "query": "新手要理解哪些階段？",
+      "wiki": [
+        "prepare",
+        "packing",
+        "security",
+        "arrival"
+      ],
+      "claims": [
+        "documents",
+        "bags",
+        "departure-flow",
+        "arrive"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S10"
+      ]
+    },
+    {
+      "slide": 2,
+      "query": "出發前該查哪些文件？",
+      "wiki": [
+        "prepare"
+      ],
+      "claims": [
+        "documents",
+        "organize"
+      ],
+      "sources": [
+        "S01",
+        "S08"
+      ]
+    },
+    {
+      "slide": 3,
+      "query": "隨身與託運有何差別？",
+      "wiki": [
+        "packing"
+      ],
+      "claims": [
+        "bags",
+        "eva-bag"
+      ],
+      "sources": [
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "slide": 4,
+      "query": "200 mL 瓶子剩一點可手提嗎？",
+      "wiki": [
+        "packing"
+      ],
+      "claims": [
+        "liquid"
+      ],
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "slide": 5,
+      "query": "長榮的行動電源放哪裡？",
+      "wiki": [
+        "power"
+      ],
+      "claims": [
+        "eva-power",
+        "capacity"
+      ],
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "slide": 6,
+      "query": "可以把華航與大韓的容量條件混用嗎？",
+      "wiki": [
+        "power"
+      ],
+      "claims": [
+        "ci-power",
+        "ke-power",
+        "compare-rule"
+      ],
+      "sources": [
+        "S03",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "slide": 7,
+      "query": "三種打包判斷是否正確？",
+      "wiki": [
+        "packing",
+        "power"
+      ],
+      "claims": [
+        "liquid",
+        "eva-power",
+        "compare-rule"
+      ],
+      "sources": [
+        "S03",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "slide": 8,
+      "query": "線上報到及一小時截止代表什麼？",
+      "wiki": [
+        "checkin"
+      ],
+      "claims": [
+        "time",
+        "bagdrop"
+      ],
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "slide": 9,
+      "query": "Gate、Boarding time、Seat 是什麼？",
+      "wiki": [
+        "checkin"
+      ],
+      "claims": [
+        "pass"
+      ],
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "slide": 10,
+      "query": "完成報到後接著做什麼？",
+      "wiki": [
+        "security"
+      ],
+      "claims": [
+        "departure-flow",
+        "screening"
+      ],
+      "sources": [
+        "S03",
+        "S05"
+      ]
+    },
+    {
+      "slide": 11,
+      "query": "何時應前往登機門？",
+      "wiki": [
+        "security"
+      ],
+      "claims": [
+        "gate"
+      ],
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "slide": 12,
+      "query": "韓國入境卡與 K-ETA 差在哪？",
+      "wiki": [
+        "korea"
+      ],
+      "claims": [
+        "entry-form",
+        "exempt",
+        "korea-case"
+      ],
+      "sources": [
+        "S01",
+        "S03",
+        "S07",
+        "S08",
+        "S09",
+        "S11"
+      ]
+    },
+    {
+      "slide": 13,
+      "query": "入境後如何領行李與通過海關？",
+      "wiki": [
+        "arrival"
+      ],
+      "claims": [
+        "arrive",
+        "customs"
+      ],
+      "sources": [
+        "S10",
+        "S11",
+        "S14"
+      ]
+    },
+    {
+      "slide": 14,
+      "query": "行李未到或找不到交通怎麼辦？",
+      "wiki": [
+        "arrival",
+        "help"
+      ],
+      "claims": [
+        "lost",
+        "transport",
+        "help-phrases"
+      ],
+      "sources": [
+        "S04",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "slide": 15,
+      "query": "如何把知識變成準備清單？",
+      "wiki": [
+        "prepare",
+        "packing",
+        "power",
+        "checkin",
+        "korea",
+        "arrival"
+      ],
+      "claims": [
+        "documents",
+        "liquid",
+        "eva-power",
+        "time",
+        "exempt",
+        "customs"
+      ],
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S09",
+        "S11",
+        "S14"
+      ]
+    }
+  ],
+  "source_issues": [
+    {
+      "id": "R01",
+      "stage": "來源取得",
+      "observation": "桃園機場安檢頁的網頁讀取回傳 0 行正文，只有搜尋摘要可見。",
+      "change": "不把它計入已 ingest 的正文來源；改用長榮限制物品正文與航警程序頁。",
+      "result": "液體與流程都有可定位的官方段落。",
+      "evidence": "https://web.taoyuan-airport.com/secuque"
+    },
+    {
+      "id": "R02",
+      "stage": "規則歸類",
+      "observation": "華航同頁對設備電池、備用電池及行動電源列出不同表格；大韓行動電源規則也與華航不同。",
+      "change": "在 ingest 就記錄物品類別與承運航空；不等投影片生成後才拆開。",
+      "result": "Wiki 與比較頁各自引用 S06、S07，沒有產生一套通用容量規則。",
+      "evidence": "S06、S07"
+    },
+    {
+      "id": "R03",
+      "stage": "適用對象檢查",
+      "observation": "仁川入境總覽只用一般外國人描述入境卡，電子入境卡專頁列出 K-ETA 等例外。",
+      "change": "改以專責 S09 判定適用對象，總覽 S10 只支持動線。",
+      "result": "明確區分「持 K-ETA」及「免申請 K-ETA」。",
+      "evidence": "S09、S10"
+    },
+    {
+      "id": "R04",
+      "stage": "期限檢查",
+      "observation": "長榮報到頁的一小時是完成報到期限；30 分鐘句子特別針對已持登機證的轉機旅客。",
+      "change": "在整理時排除可能被推廣為所有旅客的統一到機場或登機時間，改教核對當次資訊。",
+      "result": "簡報保留正確的「完成報到」語意。",
+      "evidence": "S04"
+    },
+    {
+      "id": "R05",
+      "stage": "程式檢查",
+      "observation": "第一次執行 check.py 時，流程頁連到尚未生成的 checks.json，導致內部連結檢查失敗。",
+      "change": "先建立明確標示 running／passed=false 的報告，再執行檢查；全部通過後才寫完成結果。",
+      "result": "重新執行後，6 個 HTML 頁面、207 個內部引用與來源鏈均通過。",
+      "evidence": "check.py、checks.json；本次實際終端執行"
+    }
+  ]
+}

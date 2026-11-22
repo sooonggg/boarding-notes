@@ -1,0 +1,1472 @@
+{
+  "checked_at": "2026-11-22T23:14:20+08:00",
+  "sources": 14,
+  "wiki_topics": 8,
+  "slides": 15,
+  "html_pages": 6,
+  "local_references": 207,
+  "passed": true,
+  "checks": [
+    {
+      "check": "至少五篇不同官方來源",
+      "passed": true
+    },
+    {
+      "check": "所有來源有適用範圍、查核日、定位與摘要",
+      "passed": true
+    },
+    {
+      "check": "來源 ID 與事實 ID 唯一",
+      "passed": true
+    },
+    {
+      "check": "每個 Wiki 事實都有存在的來源",
+      "passed": true
+    },
+    {
+      "check": "Wiki 相關條目均存在",
+      "passed": true
+    },
+    {
+      "check": "簡報 8 至 15 頁且每頁由 Wiki 事實構成",
+      "passed": true
+    },
+    {
+      "check": "所有 ingest 來源均進入簡報證據鏈",
+      "passed": true
+    },
+    {
+      "check": "華航與大韓限制各有獨立來源",
+      "passed": true
+    },
+    {
+      "check": "長榮大容量結論保留不判定限制",
+      "passed": true
+    },
+    {
+      "check": "報到截止使用完成語意",
+      "passed": true
+    },
+    {
+      "check": "wiki.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
+      "check": "index.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
+      "check": "submission.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
+      "check": "slides.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
+      "check": "workflow.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
+      "check": "sources.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #packing",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #checkin",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #help",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → raw.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → wiki.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S08",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S08",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #checkin",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S02",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S02",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S02",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S02",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S06",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S06",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S07",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S07",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S06",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S06",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S07",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S07",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #packing",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S05",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S05",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S05",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S05",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #checkin",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S08",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S08",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S09",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S09",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S01",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S03",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S07",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S07",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S08",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S08",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S09",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S09",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S11",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S11",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S10",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S10",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S11",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S11",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S14",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S14",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S12",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S12",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #help",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S13",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S13",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S04",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S12",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S12",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S13",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S13",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → app.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 index.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → slides.html#slide-6",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 slides.html#slide-6",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → app.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 submission.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → app.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 slides.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#documents",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#documents",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#bags",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#bags",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#departure-flow",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#departure-flow",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#arrive",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrive",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#documents",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#documents",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#organize",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#organize",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#bags",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#bags",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#eva-bag",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#eva-bag",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#liquid",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#liquid",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#eva-power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#eva-power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#capacity",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#capacity",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#ci-power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#ci-power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#ke-power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#ke-power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#compare-rule",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#compare-rule",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#liquid",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#liquid",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#eva-power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#eva-power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#compare-rule",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#compare-rule",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#time",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#time",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#bagdrop",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#bagdrop",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#pass",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#pass",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#departure-flow",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#departure-flow",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#screening",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#screening",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#gate",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#gate",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#entry-form",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#entry-form",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#exempt",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#exempt",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#korea-case",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea-case",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#arrive",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrive",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#customs",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#customs",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#lost",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#lost",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#transport",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#transport",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#help-phrases",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help-phrases",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#documents",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#documents",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#liquid",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#liquid",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#eva-power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#eva-power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#time",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#time",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#exempt",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#exempt",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#customs",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#customs",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → app.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 workflow.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → raw.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → wiki.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → run-log.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → checks.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → browser-check.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → app.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → raw.json",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#packing",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#checkin",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#security",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#power",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → app.js",
+      "passed": true
+    }
+  ],
+  "limits": "這是資料結構、引用與內部連結檢查；規則內容由官方來源審閱，畫面互動另記 browser-check.json。"
+}
