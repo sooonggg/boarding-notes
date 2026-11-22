@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-22T23:14:20+08:00",
-  "sources": 14,
-  "wiki_topics": 8,
+  "checked_at": "2026-11-22T23:56:30+08:00",
+  "sources": 16,
+  "wiki_topics": 9,
   "slides": 15,
-  "html_pages": 6,
-  "local_references": 207,
+  "html_pages": 7,
+  "local_references": 252,
   "passed": true,
   "checks": [
     {
@@ -72,6 +72,10 @@
       "passed": true
     },
     {
+      "check": "trip.html 有單一 H1、正確語言、無重複 ID",
+      "passed": true
+    },
+    {
       "check": "內部連結 wiki.html → style.css",
       "passed": true
     },
@@ -85,6 +89,10 @@
     },
     {
       "check": "內部連結 wiki.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → trip.html",
       "passed": true
     },
     {
@@ -161,6 +169,14 @@
     },
     {
       "check": "錨點存在 wiki.html#help",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #destinations",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#destinations",
       "passed": true
     },
     {
@@ -620,6 +636,46 @@
       "passed": true
     },
     {
+      "check": "內部連結 wiki.html → sources.html#S15",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S15",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → sources.html#S16",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 sources.html#S16",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #prepare",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#prepare",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #korea",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#korea",
+      "passed": true
+    },
+    {
+      "check": "內部連結 wiki.html → #arrival",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#arrival",
+      "passed": true
+    },
+    {
       "check": "內部連結 wiki.html → sources.html",
       "passed": true
     },
@@ -648,6 +704,10 @@
       "passed": true
     },
     {
+      "check": "內部連結 index.html → trip.html",
+      "passed": true
+    },
+    {
       "check": "內部連結 index.html → slides.html",
       "passed": true
     },
@@ -660,11 +720,43 @@
       "passed": true
     },
     {
+      "check": "內部連結 index.html → trip.html",
+      "passed": true
+    },
+    {
       "check": "內部連結 index.html → slides.html",
       "passed": true
     },
     {
-      "check": "內部連結 index.html → wiki.html",
+      "check": "內部連結 index.html → trip.html#packing-list",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#packing-list",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → trip.html#trip-setup",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#trip-setup",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → trip.html#my-ticket",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#my-ticket",
+      "passed": true
+    },
+    {
+      "check": "內部連結 index.html → trip.html#airport-maps",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#airport-maps",
       "passed": true
     },
     {
@@ -732,6 +824,14 @@
       "passed": true
     },
     {
+      "check": "內部連結 index.html → wiki.html#destinations",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#destinations",
+      "passed": true
+    },
+    {
       "check": "內部連結 index.html → slides.html#slide-6",
       "passed": true
     },
@@ -768,6 +868,10 @@
       "passed": true
     },
     {
+      "check": "內部連結 submission.html → trip.html",
+      "passed": true
+    },
+    {
       "check": "內部連結 submission.html → slides.html",
       "passed": true
     },
@@ -777,6 +881,10 @@
     },
     {
       "check": "內部連結 submission.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 submission.html → trip.html",
       "passed": true
     },
     {
@@ -821,6 +929,10 @@
     },
     {
       "check": "內部連結 slides.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → trip.html",
       "passed": true
     },
     {
@@ -1140,6 +1252,22 @@
       "passed": true
     },
     {
+      "check": "內部連結 slides.html → wiki.html#japan-entry",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#japan-entry",
+      "passed": true
+    },
+    {
+      "check": "內部連結 slides.html → wiki.html#singapore-entry",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#singapore-entry",
+      "passed": true
+    },
+    {
       "check": "內部連結 slides.html → sources.html",
       "passed": true
     },
@@ -1165,6 +1293,10 @@
     },
     {
       "check": "內部連結 workflow.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 workflow.html → trip.html",
       "passed": true
     },
     {
@@ -1204,6 +1336,10 @@
       "passed": true
     },
     {
+      "check": "內部連結 workflow.html → trip-browser-check.json",
+      "passed": true
+    },
+    {
       "check": "內部連結 workflow.html → sources.html",
       "passed": true
     },
@@ -1229,6 +1365,10 @@
     },
     {
       "check": "內部連結 sources.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → trip.html",
       "passed": true
     },
     {
@@ -1456,6 +1596,22 @@
       "passed": true
     },
     {
+      "check": "內部連結 sources.html → wiki.html#destinations",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#destinations",
+      "passed": true
+    },
+    {
+      "check": "內部連結 sources.html → wiki.html#destinations",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 wiki.html#destinations",
+      "passed": true
+    },
+    {
       "check": "內部連結 sources.html → sources.html",
       "passed": true
     },
@@ -1465,6 +1621,118 @@
     },
     {
       "check": "內部連結 sources.html → app.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → style.css",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → #main",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#main",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → index.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → trip.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → workflow.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → #trip-setup",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#trip-setup",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → #my-ticket",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#my-ticket",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → #packing-list",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#packing-list",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → #step-guide",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#step-guide",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → #airport-maps",
+      "passed": true
+    },
+    {
+      "check": "錨點存在 trip.html#airport-maps",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → slides.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → wiki.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → trip-data.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → trip.js",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → sources.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → submission.html",
+      "passed": true
+    },
+    {
+      "check": "內部連結 trip.html → app.js",
       "passed": true
     }
   ],

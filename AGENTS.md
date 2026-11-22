@@ -29,4 +29,8 @@
 深藍、天空藍、黃色的機場小抄風格。正文至少 16px、手機可讀。簡報 8–15 頁，一頁一個重點；支援按鈕、方向鍵、頁碼、深連結與無 JS 閱讀。使用相對連結。英文句為教學自編，標明非官方翻譯。虛構登機證必須標示示意。
 
 ## 重建與擴充
-使用 Python 3 標準函式庫：`python3 build.py`，再 `python3 check.py`。新增來源先寫 raw.json，新增條目寫 wiki.json，最後在 lesson.json 選取 claim；不要直接改生成的 HTML。公開前以瀏覽器確認桌機與 390px 手機版、翻頁及練習題。無 API key、無旅客個資、無追蹤程式。
+使用 Python 3 標準函式庫：`python3 build.py`，再 `python3 check.py`。新增來源先寫 raw.json，新增條目寫 wiki.json，最後在 lesson.json 選取 claim；不要直接改生成的 HTML。公開前以瀏覽器確認桌機與 390px 手機版、翻頁及練習題。無 API key、無旅客個資上傳、無追蹤程式。
+
+## 互動旅程工具
+trip-template.txt 由 build.py 包成 trip.html，不直接改生成 HTML。trip-data.js 保存機場入口、國家提醒與整理清單；規則連回 Wiki，自編整理建議要標示。新增國家先加官方資料與 Wiki。選項不代表有直飛或保證入境。切換情境要清除不再適用的確認勾選。
+機票檔案僅瀏覽器 Object URL 預覽，禁止上傳或保存原檔；使用後撤銷 URL。只有使用者點擊儲存才存本機表單與清單。新增自訂文字用 textContent，不用 innerHTML。外部地圖需點擊才載入，不含旅客資料。必須測試儲存後重載、國家切換、檔案限制、文字下載、手機溢出；未測項目如實列出。

@@ -1,0 +1,90 @@
+{
+  "tested_at": "2026-11-22T23:56:30+08:00",
+  "executor": "Codex 使用本機瀏覽器操作；非使用者親身旅行紀錄",
+  "environment": "桌機瀏覽器及 390 x 844 viewport",
+  "passed": true,
+  "checks": [
+    {
+      "name": "韓國切換仁川，日本可選成田或羽田，新加坡切換樟宜",
+      "passed": true
+    },
+    {
+      "name": "對應國家教學與官方來源同步切換",
+      "passed": true
+    },
+    {
+      "name": "起飛前後時間填反時顯示提示",
+      "passed": true
+    },
+    {
+      "name": "航線改變清空航廈與登機門，提醒重新核對",
+      "passed": true
+    },
+    {
+      "name": "勾選護照後顯示 1/27；新增項目後為 1/28",
+      "passed": true
+    },
+    {
+      "name": "只看未完成會隱藏完成項目，全部可還原",
+      "passed": true
+    },
+    {
+      "name": "自訂項目含 <test> 以文字呈現，不產生 HTML 元素",
+      "passed": true
+    },
+    {
+      "name": "換航空清除行動電源確認，顯示新航空來源",
+      "passed": true
+    },
+    {
+      "name": "儲存後重載保留航班 TEST123、HND、勾選及自訂項目",
+      "passed": true
+    },
+    {
+      "name": "六個階段都能切換出各自步驟與英文句",
+      "passed": true
+    },
+    {
+      "name": "羽田 Google Maps 實際顯示；官方連結對應羽田樓層指南",
+      "passed": true
+    },
+    {
+      "name": "單頁 PDF 在本機 canvas 顯示 DEMO ONLY 測試文字",
+      "passed": true
+    },
+    {
+      "name": "雙頁 PDF 顯示 1/2，可到 2/2 再回 1/2",
+      "passed": true
+    },
+    {
+      "name": "圖片取代 PDF 可顯示，移除後清空",
+      "passed": true
+    },
+    {
+      "name": "拒絕文字檔與大於 10 MB 的 PDF",
+      "passed": true
+    },
+    {
+      "name": "下載文字小抄含航班、勾選、自訂文字及官方網址",
+      "passed": true
+    },
+    {
+      "name": "390px 版面 scrollWidth 等於 390，沒有橫向溢出",
+      "passed": true
+    },
+    {
+      "name": "測試後清除，恢復預設 0/27 與空白個人欄位",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "未送出實際航空報到或入境表單",
+    "未實際列印到印表機",
+    "未逐一測試所有真實機票 PDF 字型與加密格式；不支援時有提示",
+    "地圖需要網路，無即時室內定位；官方動態地圖內容不是完整 ingest 來源",
+    "只支援列出的國家與機場，不代表任意組合皆有直飛航班"
+  ],
+  "fixes": [
+    "原生 PDF iframe 空白，改為隨網站提供的 PDF.js 本機繪製"
+  ]
+}

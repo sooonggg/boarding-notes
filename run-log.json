@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-22T23:14:20+08:00",
+  "built_at": "2026-11-22T23:56:30+08:00",
   "mode": "Codex 協助查詢、整理及寫程式；Python 依 Wiki ID 選取內容產生 HTML。不是網站訪客即時呼叫 LLM 的自動代理，也沒有使用向量資料庫。",
-  "ingested_source_count": 14,
-  "wiki_topics": 8,
+  "ingested_source_count": 16,
+  "wiki_topics": 9,
   "slide_count": 15,
   "retrieval_trace": [
     {
@@ -238,7 +238,8 @@
         "power",
         "checkin",
         "korea",
-        "arrival"
+        "arrival",
+        "destinations"
       ],
       "claims": [
         "documents",
@@ -246,7 +247,9 @@
         "eva-power",
         "time",
         "exempt",
-        "customs"
+        "customs",
+        "japan-entry",
+        "singapore-entry"
       ],
       "sources": [
         "S01",
@@ -254,7 +257,9 @@
         "S04",
         "S09",
         "S11",
-        "S14"
+        "S14",
+        "S15",
+        "S16"
       ]
     }
   ],
@@ -298,6 +303,22 @@
       "change": "先建立明確標示 running／passed=false 的報告，再執行檢查；全部通過後才寫完成結果。",
       "result": "重新執行後，6 個 HTML 頁面、207 個內部引用與來源鏈均通過。",
       "evidence": "check.py、checks.json；本次實際終端執行"
+    },
+    {
+      "id": "R06",
+      "stage": "使用情境檢查",
+      "observation": "使用者試看第一版後指出只有閱讀內容，缺少出國清單、選擇機場、機票與地圖。",
+      "change": "把「新手能否真的完成準備」提前到教學大綱前檢查，新增可勾選清單、旅程資訊、步驟教學與地圖。",
+      "result": "將閱讀型教材延伸為可操作的旅程小抄；實測結果另列 trip-browser-check.json。",
+      "evidence": "本次使用者回饋；trip.html、trip.js"
+    },
+    {
+      "id": "R07",
+      "stage": "機票預覽實測",
+      "observation": "本機瀏覽器測試中，原生 iframe PDF 預覽空白；移除 sandbox 後仍空白。",
+      "change": "改用隨網站提供的 Mozilla PDF.js 在本機繪製頁面，提供換頁與原始 PDF 入口。",
+      "result": "以自製 DEMO ONLY 測試檔確認文字已出現在 canvas；圖片替換與移除也測通。",
+      "evidence": "trip.js、pdf.mjs、trip-browser-check.json；本次實際瀏覽器截圖"
     }
   ]
 }

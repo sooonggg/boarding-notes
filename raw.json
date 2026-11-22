@@ -166,5 +166,29 @@
     "limit": "頁內不同段落保留不同年代說明，僅取已與專責官方頁確認的內容，不採酒類等免稅數字。",
     "method": "讀取官方網頁正文後改寫摘要",
     "status": "已查核所引用段落"
+  },
+  {
+    "id": "S15",
+    "title": "日本數位廳｜Visit Japan Web",
+    "url": "https://www.digital.go.jp/en/policies/visit_japan_web",
+    "checked": "2026-11-22",
+    "scope": "日本入境程序的線上資訊登錄服務",
+    "section": "Visit Japan Web 服務介紹",
+    "notes": "Visit Japan Web 可預先登錄入境審查、海關申報及免稅購物所需資訊。",
+    "limit": "這是手續服務，不代表取得簽證或入境許可；是否需簽證仍按國籍、目的與停留條件查核。",
+    "method": "讀取官方正文後摘要",
+    "status": "已查核所引用段落"
+  },
+  {
+    "id": "S16",
+    "title": "新加坡 ICA｜SG Arrival Card",
+    "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+    "checked": "2026-11-22",
+    "scope": "需辦理新加坡入境的旅客；官方列有例外",
+    "section": "Who Needs to Submit / When to Submit / Things to Note",
+    "notes": "適用旅客須在抵達日前三天內（含抵達日）提交 SGAC。未通過入境查驗的過境旅客等有例外。SGAC 不是簽證。",
+    "limit": "不可把 SGAC 當入境資格保證；應先查官方適用對象、簽證及其他入境要求。",
+    "method": "讀取官方正文後摘要",
+    "status": "已查核所引用段落"
   }
 ]

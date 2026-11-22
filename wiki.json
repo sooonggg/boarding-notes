@@ -358,5 +358,40 @@
       "zh": "請問哪裡可以買機場鐵路車票？",
       "kind": "AI 自編英文練習，非官方翻譯"
     }
+  },
+  {
+    "id": "destinations",
+    "title": "換個國家，入境準備也要換",
+    "question": "日本、新加坡和韓國要填同一種入境卡嗎？",
+    "claims": [
+      {
+        "id": "japan-entry",
+        "title": "日本：先認識 Visit Japan Web",
+        "text": "Visit Japan Web 可預先登錄入境審查、海關申報及免稅購物所需資訊。 這不是入境資格保證；仍需依自己的護照與旅遊目的確認簽證等要求。",
+        "sources": [
+          "S15"
+        ],
+        "kind": "官方資料整理"
+      },
+      {
+        "id": "singapore-entry",
+        "title": "新加坡：查 SG Arrival Card 適用條件",
+        "text": "適用旅客須在抵達日前三天內（含抵達日）提交 SGAC。未通過入境查驗的過境旅客等有例外。SGAC 不是簽證。",
+        "sources": [
+          "S16"
+        ],
+        "kind": "官方資料整理"
+      }
+    ],
+    "related": [
+      "prepare",
+      "korea",
+      "arrival"
+    ],
+    "phrase": {
+      "en": "Where is the immigration counter?",
+      "zh": "請問入境查驗櫃檯在哪裡？",
+      "kind": "AI 自編英文練習，非官方翻譯"
+    }
   }
 ]

@@ -11,7 +11,7 @@
 
 ## 怎麼建立
 
-先與使用者討論，決定生活情境、受眾、語言與名稱。Codex 查閱 14 篇官方頁面，將摘要、適用範圍、段落定位與查核日期記入 `raw.json`，再整合為 `wiki.json` 的 8 個互相連結的主題。`lesson.json` 定義每頁問題及其 Wiki 事實 ID；`build.py` 依這些 ID 產生簡報與網站。
+先與使用者討論，決定生活情境、受眾、語言與名稱。Codex 查閱 16 篇官方頁面，將摘要、適用範圍、段落定位與查核日期記入 `raw.json`，再整合為 `wiki.json` 的 9 個互相連結的主題。`lesson.json` 定義每頁問題及其 Wiki 事實 ID；`build.py` 依這些 ID 產生簡報與網站。
 
 這是由 LLM 協助整理的 Wiki 與可追溯的生成流程，網站本身是靜態 HTML，不包含即時 LLM 聊天或自動交通查詢。所有英文求助句與示意登機證為 AI 編寫的教學內容。
 
@@ -30,7 +30,7 @@ python3 -m http.server 8766
 ## 原始資料與規則
 
 - `AGENTS.md`：之後新增主題應遵守的開發、引用與查核規則。
-- `raw.json`：14 篇官方文章的 ingest 筆記，非全文鏡像。
+- `raw.json`：16 篇官方文章的 ingest 筆記，非全文鏡像。
 - `wiki.json`：主題、事實、來源 ID、英文練習及相關條目。
 - `lesson.json`：教學大綱與檢索問題。
 - `workflow.json`：先討論後生成的決策、回圈與實際來源問題。
@@ -45,3 +45,16 @@ python3 -m http.server 8766
 ## AI 協作
 
 使用者決定主題、受眾、語言、案例及名稱；Codex 協助資料查詢、知識整理、程式、視覺與測試。反思記錄的是此次資料處理觀察，不冒充使用者的旅行經驗。
+
+## 我的旅程工具
+
+[開啟旅程工具](https://sooonggg.github.io/boarding-notes/trip.html)：27 項分類清單、國家與機場切換、本機機票圖片／PDF 預覽、手動航班資訊、六階段步驟、地圖入口、明確點擊後的本機儲存與文字下載。支援韓國仁川、日本成田／羽田、新加坡樟宜，出發機場為桃園／松山。這是準備指引，不保證選項之間有直飛航班。
+
+- `trip-template.txt`：工具頁 HTML 片段，由 build.py 包成 trip.html。
+- `trip-data.js`：機場官方導覽入口、Wiki 提醒、清單與自編操作教學。地圖入口屬資源索引，未假稱讀取動態地圖內容。
+- `trip.js`：本機互動；沒有機票上傳 API、OCR 或即時航班查詢。機票僅 Object URL 預覽，重新整理即清除。填寫欄位與進度只有按儲存才寫入 localStorage；不跨裝置同步。
+- `trip-browser-check.json`：本次實際測試紀錄。原 browser-check.json 保留第一版測試當時結果。
+
+Google Maps 僅在點擊「顯示位置地圖」後載入，使用機場名稱，不傳送旅客機票與表單。印刷與文字小抄都不包含機票檔案。
+
+PDF 預覽使用 npm 官方套件 pdfjs-dist 4.10.38 的 pdf.mjs 與 pdf.worker.mjs，本機繪製、不上傳原檔；授權見 PDFJS-LICENSE.txt。選擇 PDF 後才載入模組。受密碼保護或不支援檔案會提示改用圖片。

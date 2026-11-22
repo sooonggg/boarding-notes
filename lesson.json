@@ -166,7 +166,9 @@
       "eva-power",
       "time",
       "exempt",
-      "customs"
+      "customs",
+      "japan-entry",
+      "singapore-entry"
     ],
     "type": "finish",
     "extra": ""
