@@ -16,7 +16,7 @@ assert all(set(w['related'])<=set(W) for w in wiki)
 def nav(active):
  return '<header><a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">✈</span>登機小抄</a><nav aria-label="主要導覽">'+''.join(f'<a href="{url}" '+('aria-current="page"' if active==key else '')+f'>{text}</a>' for key,url,text in [('trip','trip.html','我的旅程'),('slides','slides.html','開始教學'),('wiki','wiki.html','查小抄'),('workflow','workflow.html','製作紀錄')])+'</nav></header>'
 def page(title,body,active=''):
- return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="登機小抄：第一次自己出國，從打包到抵達。從官方來源整理的 LLM Wiki 與教學 HTML 簡報。"><title>'+e(title)+'｜登機小抄</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">跳到內容</a>'+nav(active)+body+'<footer><p><b>登機小抄</b> · 非官方教學專案 · 資料查核：2026-11-22<br>規則會更新，出發前請再核對實際航空公司、機場與目的地官方公告。英文為自編練習句。</p><a href="sources.html">官方來源</a><a href="submission.html">作業說明</a><a href="https://github.com/sooonggg/boarding-notes">GitHub 原始碼</a></footer><script src="app.js"></script></body></html>'
+ return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="登機小抄：第一次自己出國，從打包到抵達。從官方來源整理的 LLM Wiki 與教學 HTML 簡報。"><title>'+e(title)+'｜登機小抄</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">跳到內容</a>'+nav(active)+body+'<footer><p><b>登機小抄</b> · 非官方教學專案 · 來源各有查核日期，部分於 2026-12-17 重核<br>規則會更新，出發前請再核對實際航空公司、機場與目的地官方公告。英文為自編練習句。</p><a href="sources.html">官方來源</a><a href="project.html">專案介紹</a><a href="https://github.com/sooonggg/boarding-notes">GitHub 原始碼</a></footer><script src="app.js"></script></body></html>'
 def out(name,title,body,active=''):(P/name).write_text(page(title,body,active),encoding='utf-8')
 def refs(ids):return ''.join(f'<a href="sources.html#{sid}">{sid} {e(S[sid]["title"])}</a>' for sid in ids)
 def claim(cid,full=True):
@@ -34,12 +34,13 @@ body='<main id="main"><section class="hero"><div><span class="eyebrow">BOARDING 
 out('index.html','第一次自己出國，從打包到抵達',body)
 body='<main id="main"><div class="section-title"><span class="eyebrow">LLM WIKI / 知識庫</span><h1>把每一個不確定，<br>拆成找得到的答案。</h1><p class="lead">由官方來源整理，每則重點附來源，相關主題彼此連結。</p></div><div class="wiki-layout"><aside class="wiki-menu" aria-label="Wiki 主題">'+''.join(f'<a href="#{w["id"]}">{e(w["title"])}</a>' for w in wiki)+'<a href="raw.json">逐篇 ingest 筆記（JSON）</a><a href="wiki.json">Wiki 結構（JSON）</a></aside><div>'
 for w in wiki:
- body+=f'<section class="wiki-article" id="{w["id"]}"><span class="eyebrow">{e(w["id"].upper())} / 查核 2026-11-22</span><h2>{e(w["title"])}</h2><p class="lead">{e(w["question"])}</p>'+''.join(claim(c['id']) for c in w['claims'])+phrase(w)+'<div class="related">接著看：'+''.join(f'<a href="#{rid}">{e(W[rid]["title"])}</a>' for rid in w['related'])+'</div></section>'
+ body+=f'<section class="wiki-article" id="{w["id"]}"><span class="eyebrow">{e(w["id"].upper())} / 查核日期見各來源</span><h2>{e(w["title"])}</h2><p class="lead">{e(w["question"])}</p>'+''.join(claim(c['id']) for c in w['claims'])+phrase(w)+'<div class="related">接著看：'+''.join(f'<a href="#{rid}">{e(W[rid]["title"])}</a>' for rid in w['related'])+'</div></section>'
 body+='</div></div></main>';out('wiki.html','搭機知識庫',body,'wiki')
-body='<main id="main" class="wide"><div class="section-title"><span class="eyebrow">SOURCE LIBRARY / 逐篇 INGEST</span><h1>小抄的每一句，<br>都有出處可查。</h1><p class="lead">16 篇不同官方頁面。先讀取正文、記錄適用範圍，再改寫為來源筆記，最後整合成 Wiki；不是只收藏連結。</p></div><p class="notice">查核日：2026-11-22。以下是摘要，不是官方全文。查核日不等於規定生效日。<a href="raw.json">下載完整來源筆記</a></p>'
+body='<main id="main" class="wide"><div class="section-title"><span class="eyebrow">SOURCE LIBRARY / 逐篇 INGEST</span><h1>小抄的每一句，<br>都有出處可查。</h1><p class="lead">16 篇不同官方頁面。先讀取正文、記錄適用範圍，再改寫為來源筆記，最後整合成 Wiki；不是只收藏連結。</p></div><p class="notice">初次整理：2026-11-22；2026-12-17 重核三家航空的行動電源段落，詳見各筆紀錄。以下是摘要，不是官方全文。查核日不等於規定生效日。<a href="raw.json">下載完整來源筆記</a></p>'
 for s in sources:
  uses=[w for w in wiki if any(s['id'] in c['sources'] for c in w['claims'])]
  body+=f'<article class="source-note" id="{s["id"]}"><span class="eyebrow">{s["id"]} / 已讀取正文</span><h2>{e(s["title"])}</h2><p><a href="{e(s["url"],quote=True)}" target="_blank" rel="noopener">開啟官方原文</a></p><p class="meta">適用範圍：{e(s["scope"])}<br>段落定位：{e(s["section"])}<br>查核日期：{s["checked"]}</p><p>{e(s["notes"])}</p><p class="notice">使用限制：{e(s["limit"])}</p><div class="source-line">整理到：'+''.join(f'<a href="wiki.html#{w["id"]}">{e(w["title"])}</a>' for w in uses)+'</div></article>'
+ if s.get('reviewed'):body+='<p class="notice">重核：'+e(s['reviewed'])+' · '+e(s['review_note'])+'</p>'
 body+='</main>';out('sources.html','官方來源與 ingest 筆記',body)
 trace=[]; html=''
 quiz=[('200 mL 的乳液瓶，只剩 20 mL，可以直接放進一般手提液體袋？','不可以','可以','以容器容量判斷；一般手提液體容器不得超過 100 mL。','liquid'),('搭長榮時，行動電源可以跟大行李一起託運嗎？','不可以','可以','行動電源不可託運，需手提攜帶並符合限制。','eva-power'),('朋友搭大韓可申請的大容量行動電源，換華航也一定可以？','不一定，要查華航','一定可以','兩家行動電源容量條件不同，不能直接套用。','compare-rule')]
@@ -91,3 +92,5 @@ out('submission.html','繳交內容整理',body)
 (P/'.nojekyll').write_text('')
 out('trip.html','我的旅程與打包清單',(P/'trip-template.txt').read_text(encoding='utf-8'),'trip')
 print(f'Built {len(sources)} sources / {len(wiki)} wiki topics / {len(lesson)} slides at {now}')
+
+out('project.html','專案介紹',(P/'project-template.txt').read_text(encoding='utf-8'))

@@ -34,3 +34,10 @@
 ## 互動旅程工具
 trip-template.txt 由 build.py 包成 trip.html，不直接改生成 HTML。trip-data.js 保存機場入口、國家提醒與整理清單；規則連回 Wiki，自編整理建議要標示。新增國家先加官方資料與 Wiki。選項不代表有直飛或保證入境。切換情境要清除不再適用的確認勾選。
 機票檔案僅瀏覽器 Object URL 預覽，禁止上傳或保存原檔；使用後撤銷 URL。只有使用者點擊儲存才存本機表單與清單。新增自訂文字用 textContent，不用 innerHTML。外部地圖需點擊才載入，不含旅客資料。必須測試儲存後重載、國家切換、檔案限制、文字下載、手機溢出；未測項目如實列出。
+
+## 期末版本維護
+- project-template.txt 由 build.py 產生 project.html；submission.html 保留原 Wiki 作業內容。
+- 新增重要旅程條件時，評估是否需要重設相關清單勾選與觸發 reviewPending。保留手動資料但明確標示待核對，不悄悄刪除。
+- route-review 的核對狀態必須跟著儲存與文字匯出；不能把使用者核對宣稱為官方驗證。
+- 來源重核須寫 reviewed 與 review_note，不能把局部重核當成整站查證。
+- final-check.json 只寫實際執行結果，保留未測限制。

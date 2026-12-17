@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-22T23:56:30+08:00",
+  "built_at": "2026-12-17T14:51:24+08:00",
   "mode": "Codex 協助查詢、整理及寫程式；Python 依 Wiki ID 選取內容產生 HTML。不是網站訪客即時呼叫 LLM 的自動代理，也沒有使用向量資料庫。",
   "ingested_source_count": 16,
   "wiki_topics": 9,
